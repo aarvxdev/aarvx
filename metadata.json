@@ -1,0 +1,8 @@
+{
+  "name": "Aarav Sureka Portfolio",
+  "description": "A modern, high-tech personal portfolio for Aarav Sureka, a 13-year-old developer specializing in Odoo and web development.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
